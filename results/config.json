@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "train": 18000,
+  "validation": 10004,
+  "test": 7180,
+  "selected": [
+    "Цвет · порог 6.762",
+    "Цвет + LS, SL, ES, SE, RR",
+    "CNN без отражений"
+  ],
+  "epochs": {
+    "CNN без отражений": 8,
+    "CNN с отражениями": 8
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.10.0",
+    "torch": "2.16.0+cpu",
+    "ipython": "9.19.1"
+  },
+  "python": "3.14.4",
+  "cpu": "Intel(R) Core(TM) Ultra 5 125H",
+  "threads": 4,
+  "md5": "a8b06965200029087d5bd730944a56c1",
+  "source": "https://zenodo.org/records/10519652/files/pathmnist.npz?download=1"
+}
